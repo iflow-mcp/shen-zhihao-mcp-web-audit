@@ -2,6 +2,10 @@
 
 一个基于 Node.js 的前端工程安全审计工具，支持对本地项目和远程仓库进行全面的依赖安全审计。
 
+<a href="https://glama.ai/mcp/servers/@Shen-zhihao/mcp-web-audit">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Shen-zhihao/mcp-web-audit/badge" alt="mcp-web-audit MCP server" />
+</a>
+
 ## 🔍 功能特性
 
 - 🛡️ **全面审计**: 审计前端工程的所有直接和间接依赖
